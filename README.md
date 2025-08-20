@@ -2,11 +2,10 @@
 
 Angles (degrees, radians, and turns).
 
-<!--
 [![Test](https://github.com/crates-lurey-io/askew/actions/workflows/test.yml/badge.svg)](https://github.com/crates-lurey-io/askew/actions/workflows/test.yml)
+[![Docs](https://github.com/crates-lurey-io/askew/actions/workflows/docs.yml/badge.svg)](https://github.com/crates-lurey-io/askew/actions/workflows/docs.yml)
 [![Crates.io Version](https://img.shields.io/crates/v/askew)](https://crates.io/crates/askew)
 [![codecov](https://codecov.io/gh/crates-lurey-io/askew/graph/badge.svg?token=Z3VUWA3WYY)](https://codecov.io/gh/crates-lurey-io/askew)
--->
 
 ## Contributing
 
