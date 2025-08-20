@@ -5,7 +5,7 @@ license = "MIT"
 
 description = "Angles (degrees, radians, and turns)"
 repository = "https://github.com/crates-lurey-io/askew"
-version = "0.0.0-reserved"
+version = "0.1.0"
 
 [lints.clippy]
 pedantic = "deny"
@@ -18,3 +18,19 @@ cargo-nextest = { version = "0.9.98", locked = true }
 cargo-llvm-cov = { version = "0.6.16", locked = true }
 just = { version = "1.40.0" }
 taplo-cli = { version = "0.10.0", bins = ["taplo"] }
+
+[dependencies]
+approx = { version = "0.5.1", optional = true, default-features = false }
+bytemuck = { version = "1.23.2", features = ["derive"], optional = true }
+libm = { version = "0.2.15", optional = true }
+serde = { version = "1.0.219", features = [
+  "derive",
+], optional = true, default-features = false }
+
+[features]
+default = []
+std = []
+approx = ["dep:approx"]
+bytemuck = ["dep:bytemuck"]
+serde = ["dep:serde"]
+libm = ["dep:libm"]
